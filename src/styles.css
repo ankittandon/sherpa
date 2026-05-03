@@ -1,0 +1,99 @@
+:root {
+  color-scheme: dark light;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  overflow: hidden;
+  height: 100%;
+}
+
+.overlay {
+  position: fixed;
+  inset: 16px;
+  background: rgba(28, 28, 32, 0.92);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  color: rgba(255, 255, 255, 0.92);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  user-select: none;
+}
+
+.state-pill {
+  align-self: flex-start;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.65);
+}
+.state-pill.listening { background: rgba(95, 200, 255, 0.18); color: #8fd5ff; }
+.state-pill.thinking { background: rgba(255, 200, 80, 0.18); color: #ffd078; }
+.state-pill.done { background: rgba(110, 220, 130, 0.18); color: #9be8ad; }
+.state-pill.error { background: rgba(255, 100, 100, 0.18); color: #ff9090; }
+
+.transcript {
+  font-size: 16px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.tool-stream { display: flex; flex-direction: column; gap: 6px; }
+.tool-row {
+  font-size: 12px;
+  font-family: "SF Mono", Menlo, monospace;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.tool-row.running { color: #ffd078; }
+.tool-row.ok      { color: #9be8ad; }
+.tool-row.err     { color: #ff9090; }
+.tool-row.pending { color: #cdb6ff; }
+.tool-row .tool-name { font-weight: 600; }
+.tool-row .tool-status { opacity: 0.7; }
+
+.final {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.95);
+  padding-top: 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  margin-top: 4px;
+}
+
+.approval-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+.approval-row button {
+  flex: 1;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.92);
+  cursor: pointer;
+}
+.approval-row button.deny { color: #ff9090; }
+.approval-row button.approve { background: rgba(95, 200, 255, 0.2); color: #8fd5ff; }

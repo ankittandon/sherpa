@@ -1,0 +1,23 @@
+# Node
+node_modules
+dist
+dist-ssr
+*.local
+
+# Rust / Cargo
+target/
+**/*.rs.bk
+Cargo.lock
+
+# Tauri
+src-tauri/target/
+src-tauri/gen/
+
+# Editors
+.idea
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+
+# Models (large) — checked in via download script, not git
+models/

@@ -1,0 +1,10 @@
+[package]
+name = "sherpa-models"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[lib]
+name = "sherpa_models"
+path = "src/lib.rs"
